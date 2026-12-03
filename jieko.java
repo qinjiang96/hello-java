@@ -1,9 +1,9 @@
 interface USB{
-    void start();
+    void start();                                          //接口抽象方法，可省略public static
     void stop();
 }
 class Mouse implements USB{
-    public void start(){
+    public void start(){                                   //实现类重写接口方法，public不能省略
         System.out.println("鼠标插入，开始工作");
     }
     public void stop(){
@@ -28,7 +28,7 @@ public class jieko{
     public static void main(String args[]){
         Computer pc=new Computer();
         USB a = new Mouse();
-        pc.useUSB(a);
+        pc.useUSB(a);                                       //参数回调
         USB b = new Keyboard();
         pc.useUSB(b);
 
