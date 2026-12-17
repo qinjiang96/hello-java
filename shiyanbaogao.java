@@ -165,7 +165,6 @@ class Studentdoing implements Studentin{
             for(Student zh :xd){
                 zh.showStudent();
             }
-            System.out.println("我的学号:202505230113 姓名：黄田亮 班级：信管一班");
         }
     }
 
